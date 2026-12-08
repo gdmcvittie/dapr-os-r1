@@ -14,7 +14,6 @@
 5. Let it flash: it says "Upgrading...", then "Succeeded", and reboots by
    itself.
 
-
 ## Special thanks to:
 [@Tartarus6](https://github.com/Tartarus6)
 
