@@ -1,13 +1,5 @@
 ﻿# DAPr OS - based on Sonix Player
 
-> [!Note]
-> Huge thanks for Jepl4r/M4ttia for being the one to start this project!
-
-A replacement player for the **HiBy R3 Pro II** and the **HiBy R1**, written on
-LVGL.
-
-Everything it can do is in **[FEATURES.md](FEATURES.md)**.
-
 ## Install
 
 1. Download the firmware for your player from the releases for the R1.
